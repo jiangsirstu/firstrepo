@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理單字</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>管理單字</h1>
+    <form id="wordForm">
+        <label for="word">英文單字：</label>
+        <input type="text" id="word" required><br><br>
+        
+        <label for="translation">中文解釋：</label>
+        <input type="text" id="translation" required><br><br>
+        
+        <label for="partOfSpeech">詞性：</label>
+        <input type="text" id="partOfSpeech" required><br><br>
+        
+        <label for="example">例句：</label>
+        <input type="text" id="example" required><br><br>
+        
+        <label for="rootAnalysis">字根分析：</label>
+        <input type="text" id="rootAnalysis" required><br><br>
+        
+        <button type="submit">新增單字</button>
+    </form>
+    <a href="index.html">返回學習頁面</a>
+    <script src="admin.js"></script>
+</body>
+</html>
